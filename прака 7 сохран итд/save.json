@@ -1,0 +1,10 @@
+{
+    "heroes": [
+        {"type": "warrior", "name": "Ратибор", "maxHp": 120, "hp": 120, "attack": 18, "armor": 6},
+        {"type": "archer", "name": "Ярослава", "maxHp": 95, "hp": 95, "attack": 20, "armor": 3},
+        {"type": "mage", "name": "Велимир", "maxHp": 80, "hp": 80, "attack": 24, "armor": 1}
+    ],
+    "battle": {
+        "active": false
+    }
+}
